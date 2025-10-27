@@ -1,0 +1,21 @@
+.container {
+  padding: 20px;
+}
+.cards {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 15px;
+}
+.card {
+  background: #1e1e1e;
+  color: #fff;
+  padding: 15px;
+  border-radius: 8px;
+  width: 250px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+}
+input {
+  margin-bottom: 15px;
+  padding: 8px;
+  width: 50%;
+}
